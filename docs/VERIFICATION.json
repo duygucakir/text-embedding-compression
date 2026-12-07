@@ -1,0 +1,30 @@
+{
+  "variant": "lightweight-code-figures-tables",
+  "unchanged_copied_files_verified": 47,
+  "figures": 8,
+  "latex_tables": 12,
+  "compact_summary_json_files": 1,
+  "markdown_table_rows": {
+    "baseline": 12,
+    "pca": 9,
+    "quant": 11,
+    "uncertainty": 9,
+    "latency": 6,
+    "pareto": 13,
+    "newcorpora": 8,
+    "transfer": 12,
+    "rawprotocol": 6,
+    "trunc": 9,
+    "hnsw": 6,
+    "drift": 6
+  },
+  "scientific_implementation_modified": false,
+  "all_python_files_syntax_checked": true,
+  "updated_reproduction_wrapper_help_and_missing_input_checks": "passed",
+  "previous_full_package_validation": {
+    "core_tests_passed": 28,
+    "byte_identical_regenerated_paper_outputs": 21,
+    "rerun_for_this_packaging_only_change": false
+  },
+  "detailed_results_and_numerical_reports_included": false
+}

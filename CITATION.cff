@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite the associated article when using this code and these results. Add the final article DOI when available."
+type: software
+title: "Intrinsic Dimensionality and Compression Limits of Text Embeddings for Retrieval — code and results"
+authors:
+  - family-names: Cakir
+    given-names: Duygu
+version: "rev1-publication-package"
