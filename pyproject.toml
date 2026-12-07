@@ -1,0 +1,8 @@
+[project]
+name = "discovercomputing-rev1"
+version = "1.0.0"
+requires-python = ">=3.10"
+description = "Resumable retrieval embedding compression experiments"
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

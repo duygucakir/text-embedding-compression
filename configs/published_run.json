@@ -1,0 +1,459 @@
+{
+  "schema_version": 1,
+  "implementation_version": "rev1-v2",
+  "seed": 20261030,
+  "cooldown_seconds": 30,
+  "models": [
+    {
+      "id": "mixedbread-ai/mxbai-embed-xsmall-v1",
+      "D": 384,
+      "family": "plain",
+      "revision": "e6ac24e5d6efb8782b59de1647b3ececb4ece94e",
+      "weight_bytes": 48190272,
+      "weight_files": [
+        "model.safetensors"
+      ],
+      "documented_shortening_dims": [
+        64,
+        128,
+        256
+      ],
+      "protocol_source": "https://huggingface.co/mixedbread-ai/mxbai-embed-xsmall-v1/blob/e6ac24e5d6efb8782b59de1647b3ececb4ece94e/README.md"
+    },
+    {
+      "id": "sentence-transformers/all-MiniLM-L6-v2",
+      "D": 384,
+      "family": "plain",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "weight_bytes": 90868376,
+      "weight_files": [
+        "model.safetensors"
+      ],
+      "documented_shortening_dims": [],
+      "protocol_source": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/blob/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/README.md"
+    },
+    {
+      "id": "intfloat/e5-small-v2",
+      "D": 384,
+      "family": "e5",
+      "revision": "ffb93f3bd4047442299a41ebb6fa998a38507c52",
+      "weight_bytes": 133466304,
+      "weight_files": [
+        "model.safetensors"
+      ],
+      "documented_shortening_dims": [],
+      "protocol_source": "https://huggingface.co/intfloat/e5-small-v2/blob/ffb93f3bd4047442299a41ebb6fa998a38507c52/README.md"
+    },
+    {
+      "id": "BAAI/bge-small-en-v1.5",
+      "D": 384,
+      "family": "plain",
+      "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+      "weight_bytes": 133466304,
+      "weight_files": [
+        "model.safetensors"
+      ],
+      "documented_shortening_dims": [],
+      "protocol_source": "https://huggingface.co/BAAI/bge-small-en-v1.5/blob/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/README.md"
+    },
+    {
+      "id": "intfloat/e5-base-v2",
+      "D": 768,
+      "family": "e5",
+      "revision": "f52bf8ec8c7124536f0efb74aca902b2995e5bcd",
+      "weight_bytes": 437955512,
+      "weight_files": [
+        "model.safetensors"
+      ],
+      "documented_shortening_dims": [],
+      "protocol_source": "https://huggingface.co/intfloat/e5-base-v2/blob/f52bf8ec8c7124536f0efb74aca902b2995e5bcd/README.md"
+    },
+    {
+      "id": "BAAI/bge-base-en-v1.5",
+      "D": 768,
+      "family": "plain",
+      "revision": "a5beb1e3e68b9ab74eb54cfd186867f64f240e1a",
+      "weight_bytes": 437955512,
+      "weight_files": [
+        "model.safetensors"
+      ],
+      "documented_shortening_dims": [],
+      "protocol_source": "https://huggingface.co/BAAI/bge-base-en-v1.5/blob/a5beb1e3e68b9ab74eb54cfd186867f64f240e1a/README.md"
+    },
+    {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "D": 768,
+      "family": "plain",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+      "weight_bytes": 437971872,
+      "weight_files": [
+        "model.safetensors"
+      ],
+      "documented_shortening_dims": [],
+      "protocol_source": "https://huggingface.co/sentence-transformers/all-mpnet-base-v2/blob/e8c3b32edf5434bc2275fc9bab85f82640a19130/README.md"
+    },
+    {
+      "id": "Snowflake/snowflake-arctic-embed-m-v1.5",
+      "D": 768,
+      "family": "arctic",
+      "revision": "e58a8f756156a1293d763f17e3aae643474e9b8a",
+      "weight_bytes": 435588776,
+      "weight_files": [
+        "model.safetensors"
+      ],
+      "documented_shortening_dims": [
+        256
+      ],
+      "protocol_source": "https://huggingface.co/Snowflake/snowflake-arctic-embed-m-v1.5/blob/e58a8f756156a1293d763f17e3aae643474e9b8a/README.md"
+    },
+    {
+      "id": "intfloat/e5-large-v2",
+      "D": 1024,
+      "family": "e5",
+      "revision": "f169b11e22de13617baa190a028a32f3493550b6",
+      "weight_bytes": 1340616616,
+      "weight_files": [
+        "model.safetensors"
+      ],
+      "documented_shortening_dims": [],
+      "protocol_source": "https://huggingface.co/intfloat/e5-large-v2/blob/f169b11e22de13617baa190a028a32f3493550b6/README.md"
+    },
+    {
+      "id": "BAAI/bge-large-en-v1.5",
+      "D": 1024,
+      "family": "plain",
+      "revision": "d4aa6901d3a41ba39fb536a557fa166f842b0e09",
+      "weight_bytes": 1340616616,
+      "weight_files": [
+        "model.safetensors"
+      ],
+      "documented_shortening_dims": [],
+      "protocol_source": "https://huggingface.co/BAAI/bge-large-en-v1.5/blob/d4aa6901d3a41ba39fb536a557fa166f842b0e09/README.md"
+    },
+    {
+      "id": "mixedbread-ai/mxbai-embed-large-v1",
+      "D": 1024,
+      "family": "mxbai_large",
+      "revision": "b33106f585b9ce46904ad7443a3b52b7a63e231c",
+      "weight_bytes": 670328392,
+      "weight_files": [
+        "model.safetensors"
+      ],
+      "documented_shortening_dims": [
+        256,
+        512
+      ],
+      "protocol_source": "https://huggingface.co/mixedbread-ai/mxbai-embed-large-v1/blob/b33106f585b9ce46904ad7443a3b52b7a63e231c/README.md"
+    },
+    {
+      "id": "Snowflake/snowflake-arctic-embed-l",
+      "D": 1024,
+      "family": "arctic",
+      "revision": "d8fb21ca8d905d2832ee8b96c894d3298964346b",
+      "weight_bytes": 1336413848,
+      "weight_files": [
+        "model.safetensors"
+      ],
+      "documented_shortening_dims": [],
+      "protocol_source": "https://huggingface.co/Snowflake/snowflake-arctic-embed-l/blob/d8fb21ca8d905d2832ee8b96c894d3298964346b/README.md"
+    }
+  ],
+  "datasets": [
+    {
+      "id": "nfcorpus",
+      "kind": "beir",
+      "n_docs": 3633,
+      "n_queries": 323,
+      "split": "test",
+      "language": "en",
+      "domain": "nfcorpus",
+      "source": "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/nfcorpus.zip",
+      "disk_bound_bytes": 20000000,
+      "original": true
+    },
+    {
+      "id": "scifact",
+      "kind": "beir",
+      "n_docs": 5183,
+      "n_queries": 300,
+      "split": "test",
+      "language": "en",
+      "domain": "scifact",
+      "source": "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/scifact.zip",
+      "disk_bound_bytes": 40000000,
+      "original": true
+    },
+    {
+      "id": "arguana",
+      "kind": "beir",
+      "n_docs": 8674,
+      "n_queries": 1406,
+      "split": "test",
+      "language": "en",
+      "domain": "arguana",
+      "source": "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/arguana.zip",
+      "disk_bound_bytes": 80000000,
+      "original": true
+    },
+    {
+      "id": "vihealthqa",
+      "kind": "beir",
+      "n_docs": 9896,
+      "n_queries": 2013,
+      "split": "test",
+      "language": "vi",
+      "domain": "vihealthqa",
+      "source": "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/vihealthqa.zip",
+      "disk_bound_bytes": 40000000,
+      "original": true
+    },
+    {
+      "id": "scidocs",
+      "kind": "beir",
+      "n_docs": 25657,
+      "n_queries": 1000,
+      "split": "test",
+      "language": "en",
+      "domain": "scidocs",
+      "source": "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/scidocs.zip",
+      "disk_bound_bytes": 150000000,
+      "original": true
+    },
+    {
+      "id": "fiqa",
+      "kind": "beir",
+      "n_docs": 57638,
+      "n_queries": 648,
+      "split": "test",
+      "language": "en",
+      "domain": "fiqa",
+      "source": "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/fiqa.zip",
+      "disk_bound_bytes": 300000000,
+      "original": true
+    },
+    {
+      "id": "trec-covid",
+      "kind": "beir",
+      "n_docs": 171332,
+      "n_queries": 50,
+      "split": "test",
+      "language": "en",
+      "domain": "trec-covid",
+      "source": "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/trec-covid.zip",
+      "disk_bound_bytes": 1500000000,
+      "original": true
+    },
+    {
+      "id": "quora",
+      "kind": "beir",
+      "n_docs": 522931,
+      "n_queries": 10000,
+      "split": "test",
+      "language": "en",
+      "domain": "quora",
+      "source": "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/quora.zip",
+      "disk_bound_bytes": 2000000000,
+      "original": true
+    },
+    {
+      "id": "miracl-sw",
+      "kind": "miracl",
+      "language": "sw",
+      "domain": "wikipedia",
+      "split": "dev",
+      "n_docs": 131924,
+      "n_queries": 482,
+      "original": false,
+      "corpus_revision": "d921ec7e349ce0d28daf30b2da9da5ee698bef0d",
+      "qrels_revision": "5be20db9509754dadad47689368639fcec739c00",
+      "disk_bound_bytes": 2000000000,
+      "corpus_files": [
+        "docs-0.jsonl.gz"
+      ]
+    },
+    {
+      "id": "miracl-id",
+      "kind": "miracl",
+      "language": "id",
+      "domain": "wikipedia",
+      "split": "dev",
+      "n_docs": 1446315,
+      "n_queries": 960,
+      "original": false,
+      "corpus_revision": "d921ec7e349ce0d28daf30b2da9da5ee698bef0d",
+      "qrels_revision": "5be20db9509754dadad47689368639fcec739c00",
+      "disk_bound_bytes": 4000000000,
+      "corpus_files": [
+        "docs-0.jsonl.gz",
+        "docs-1.jsonl.gz",
+        "docs-2.jsonl.gz"
+      ]
+    },
+    {
+      "id": "cqadupstack-android",
+      "kind": "hf_beir",
+      "repo": "mteb/cqadupstack-android",
+      "revision": "e03f271e3f4a75f49787c838a62f671b35bc9004",
+      "split": "test",
+      "language": "en",
+      "domain": "technical_qa",
+      "n_docs": 22998,
+      "n_queries": 699,
+      "original": false,
+      "disk_bound_bytes": 300000000
+    }
+  ],
+  "encoding": {
+    "device": "auto",
+    "batch_size": 64,
+    "chunk_size": 2048,
+    "max_seq_length": null
+  },
+  "storage": {
+    "safety_factor": 1.25,
+    "reserve_gib": 10,
+    "reserve_volume_fraction": 0.05,
+    "rank_k": 1000,
+    "reference_k": 1000,
+    "compression": "npz-deflate",
+    "keep_all_embeddings": true,
+    "keep_indexes": "shared_hnsw_only"
+  },
+  "compression": {
+    "pca_variance": [
+      0.9,
+      0.95,
+      0.99
+    ],
+    "dimensions": [
+      32,
+      64,
+      96,
+      128,
+      192,
+      256,
+      384,
+      512,
+      768,
+      1024
+    ],
+    "random_seeds": [
+      13,
+      37,
+      71
+    ],
+    "pq_m": [
+      16,
+      32,
+      64
+    ],
+    "pq_bits": 8
+  },
+  "timing": {
+    "warmups": 1,
+    "repeats": 5,
+    "query_sample": 256,
+    "single_query_sample": 32,
+    "batch_sizes": [
+      1,
+      32,
+      128
+    ],
+    "threads": [
+      1,
+      4,
+      8
+    ],
+    "legacy_full_query_timing": false,
+    "top_k": 1000
+  },
+  "ann": {
+    "M": [
+      16,
+      32
+    ],
+    "efConstruction": 200,
+    "efSearch": [
+      1024,
+      2048,
+      4096
+    ],
+    "datasets": [
+      "nfcorpus",
+      "quora",
+      "miracl-sw",
+      "cqadupstack-android"
+    ]
+  },
+  "transfer": {
+    "sources": [
+      "nfcorpus",
+      "scifact",
+      "fiqa"
+    ],
+    "targets": [
+      "nfcorpus",
+      "scifact",
+      "fiqa",
+      "scidocs",
+      "miracl-sw",
+      "miracl-id",
+      "cqadupstack-android"
+    ],
+    "variance": [
+      0.9,
+      0.95,
+      0.99
+    ]
+  },
+  "drift": {
+    "sources": [
+      "nfcorpus",
+      "fiqa"
+    ],
+    "donor": "scifact",
+    "fractions": [
+      0.25,
+      0.5,
+      1.0
+    ],
+    "variance": [
+      0.95,
+      0.99
+    ]
+  },
+  "statistics": {
+    "bootstrap_replicates": 10000,
+    "confidence": 0.95,
+    "noninferiority_relative_margin": 0.01,
+    "multiple_testing": "holm"
+  },
+  "retries": {
+    "max_attempts": 3,
+    "backoff_seconds": 60
+  },
+  "qa": {
+    "enabled": false
+  },
+  "cooldown_scope": "phase_model_corpus",
+  "execution": {
+    "quality_threads": 8,
+    "hnsw_build_threads": 1,
+    "priority_policy": "core_all_original_corpora_first"
+  },
+  "source_fingerprint": "fa0753dd56d6f2dd557bed19",
+  "runtime": {
+    "python": "3.12.14",
+    "architecture": "arm64",
+    "packages": {
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.7.2",
+      "torch": "2.9.0",
+      "faiss-cpu": "1.12.0",
+      "sentence-transformers": "5.1.2",
+      "transformers": "4.57.1",
+      "tokenizers": "0.22.2"
+    }
+  }
+}
